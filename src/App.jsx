@@ -5,7 +5,7 @@ import {
 } from "recharts";
 import { supabase } from "./supabaseClient";
 import { AuthScreen, ResetPasswordScreen } from "./Auth";
-
+import { localFetch as fetch } from "./insights";
 // ─── THEME & DANH MỤC ────────────────────────────────────────────────────────
 const P = "#F97316", PD = "#C2410C", PL = "#FFF7ED", PM = "#FED7AA";
 
