@@ -857,7 +857,7 @@ function Tracker({ session }) {
         <div style={{ flex: 1, overflowY: "auto" }}>
           <div style={css.hdr}>
             <h2 style={{ margin: 0, fontSize: 18, fontWeight: 800 }}>🤖 AI Tài chính & Vay nợ</h2>
-            <p style={{ margin: "4px 0 0", opacity: .8, fontSize: 13 }}>Trợ lý thông minh powered by Claude</p>
+            <p style={{ margin: "4px 0 0", opacity: .8, fontSize: 13 }}>Trợ lý Tài Chính thông minh</p>
           </div>
 
           <div style={{ padding: "12px 16px" }}>
@@ -867,7 +867,7 @@ function Tracker({ session }) {
                 <div style={{ width: 36, height: 36, borderRadius: 12, background: `linear-gradient(135deg,${P},${PD})`, display: "flex", alignItems: "center", justifyContent: "center", fontSize: 18 }}>🤖</div>
                 <div>
                   <p style={{ margin: 0, fontWeight: 700, fontSize: 14 }}>Trợ lý AI Tài chính</p>
-                  <p style={{ margin: 0, fontSize: 11, color: "#10B981", fontWeight: 600 }}>● Claude AI</p>
+                  <p style={{ margin: 0, fontSize: 11, color: "#10B981", fontWeight: 600 }}>● AI</p>
                 </div>
               </div>
 
