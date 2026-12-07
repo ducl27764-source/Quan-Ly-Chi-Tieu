@@ -34,7 +34,7 @@ const getCat = (id) => ALL_CATS.find((c) => c.id === id) || EXPENSE_CATS[11];
 
 const DAYS = ["CN", "T2", "T3", "T4", "T5", "T6", "T7"];
 const MONTHS = ["Tháng 1","Tháng 2","Tháng 3","Tháng 4","Tháng 5","Tháng 6","Tháng 7","Tháng 8","Tháng 9","Tháng 10","Tháng 11","Tháng 12"];
-const GREETING = { role: "assistant", content: "👋 Xin chào! Tôi là trợ lý tài chính AI. Hỏi tôi bất cứ điều gì về thu chi, tiết kiệm, hay kế hoạch tài chính của bạn nhé! 💰" };
+const GREETING = { role: "assistant", content: "👋 Xin chào! Mình là trợ lý phân tích tài chính. Bạn hỏi về chi tiêu, so sánh tháng, dự báo, ngân sách, vay nợ hay lời khuyên tiết kiệm nhé! 💰" };
 const EMPTY_DEBT = { name: "", amount: "", dueDate: "", type: "owed", note: "" };
 
 // ─── TIỆN ÍCH ────────────────────────────────────────────────────────────────
